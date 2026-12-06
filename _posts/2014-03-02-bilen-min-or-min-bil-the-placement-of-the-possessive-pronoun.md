@@ -4,9 +4,9 @@ date: 2014-03-02T17:14:52+01:00
 tags:
   - pronouns
 ---
-![Bilen min - min bil](/wp-content/possessivepronouns-1024x619.jpg)
-
 In many languages, there is only one possible way of using possessive pronouns with nouns. In English, for example, they are always placed in front of the noun, as in «my car», «his parents» and «their country».
+
+![Bilen min - min bil](/wp-content/possessivepronouns-1024x619.jpg)
 
 In Norwegian there are two possibilities. The possessive either follows the noun or precedes it. Thus, you can either say «<span lang="nb">bilen min</span>», «<span lang="nb">foreldrene hans</span>» and «<span lang="nb">landet deres</span>» or «<span lang="nb">min bil</span>», «<span lang="nb">hans foreldre</span>» and «<span lang="nb">deres land</span>». When the possessive follows the noun, the noun is definite («<span lang="nb">bilen</span>»), and when it precedes the noun, the noun is indefinite («<span lang="nb">bil</span>»). Fair enough, you might know all of this already. The difficulty arises when deciding which one to use when writing or speaking Norwegian.
 
