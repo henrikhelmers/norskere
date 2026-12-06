@@ -2,7 +2,8 @@
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#542cb7">
+  <meta name="theme-color" content="#542cb7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1b1a1f" media="(prefers-color-scheme: dark)">
   {% if page.layout == "post" %}
     {% assign description = page.content | strip_html | normalize_whitespace | truncate: 160 %}
     {% assign type = "article" %}

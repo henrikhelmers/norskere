@@ -1,8 +1,13 @@
 :root {
-  --text: #515151;
-  --heading: #303030;
-  --muted: #737373;
-  --border: #eee;
+  color-scheme: light dark;
+  --bg: light-dark(#fff, #1b1a1f);
+  --text: light-dark(#515151, #c9c9c9);
+  --heading: light-dark(#303030, #ececec);
+  --muted: light-dark(#737373, #9a9a9a);
+  --border: light-dark(#eee, #333);
+  --code: light-dark(#b0414c, #f08a94);
+  --code-bg: light-dark(#f9f9f9, #2a2930);
+  --link: light-dark(#542cb7, #b8a4ff);
   --brand: #542cb7;
 }
 
@@ -26,11 +31,11 @@ html {
 body {
   margin: 0;
   color: var(--text);
-  background: #fff;
+  background: var(--bg);
 }
 
 a {
-  color: var(--brand);
+  color: var(--link);
   text-decoration: none;
 
   &:hover, &:focus-visible { text-decoration: underline; }
@@ -64,8 +69,8 @@ hr {
 code {
   padding: .25em .5em;
   font: 85% Menlo, Monaco, monospace;
-  color: #b0414c;
-  background: #f9f9f9;
+  color: var(--code);
+  background: var(--code-bg);
   border-radius: 3px;
 }
 
