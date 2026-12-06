@@ -41,6 +41,11 @@ a {
   &:hover, &:focus-visible { text-decoration: underline; }
 }
 
+.content :is(p, li) a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
 h1, h2, h3, h4 {
   margin-bottom: .5rem;
   line-height: 1.25;
