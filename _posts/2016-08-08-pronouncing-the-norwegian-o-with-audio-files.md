@@ -15,7 +15,7 @@ Listen to these minimal pairs. Although they look similar when written they are 
 
 ---
 
-#### Click the link to listen to the words:
+## Listen to the words
 
 <span lang="nb">bok - nok - amok</span> {% include audio.html file="bok-nok-amok" label="bok, nok, amok" %}  
 [uː] - [ɔ] - [u]
