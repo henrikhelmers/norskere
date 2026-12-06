@@ -190,3 +190,9 @@ img {
   a:hover { text-decoration: none; }
   a:hover small { color: inherit; }
 }
+
+.audio {
+  width: 10rem;
+  height: 2rem;
+  vertical-align: middle;
+}
