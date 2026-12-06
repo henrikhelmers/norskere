@@ -13,15 +13,13 @@ Not all of my terms are explained, and occasionally I use Norwegian words in my 
 
 Norwegians are of course also most welcome to learn more about their own language on this page. Hopefully teachers can find some explanations here as well.
 
-
 ---
 
-
-# Hannah Helmers
+## Hannah Helmers
 
 I am Hannah Helmers, a Norwegian linguist and language geek, fascinated by phonology, grammar, etymology, writing systems and the history of languages. I am also fond of comparative linguistics.
 
-### Norwegian  
+### Norwegian
 Norwegian is my native language, and I have lived in Norway most of my life. I have taught Norwegian to foreigners. In my master's thesis, written in Spanish, I compared Spanish and Norwegian phonology. Read it [here](https://www.duo.uio.no/handle/10852/25818?locale-attribute=en "Master thesis"). I love Norwegian dialects, to the extent that when moving away from Oslo, one of the main reasons I chose to move where I now live is because I love the dialect!
 
 ### English
@@ -35,10 +33,9 @@ I love reading about different languages, and it’s nice to be able to do so wi
 
 This blog is mainly about the linguistic aspects of Norwegian.
 
-
 ---
 
-# Technical
+## Technical
 
 Made with Jekyll.
 
