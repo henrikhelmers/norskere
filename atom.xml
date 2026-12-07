@@ -20,7 +20,10 @@ layout: null
    <link href="{{ site.url }}{{ post.url }}"/>
    <updated>{{ post.date | date_to_xmlschema }}</updated>
    <id>{{ site.url }}{{ site.baseurl }}{{ post.id }}</id>
-   <content type="html">{{ post.content | xml_escape }}</content>
+   {% comment %} Feed readers cannot resolve root-relative links, so make them absolute {% endcomment %}
+   {% assign src = 'src="' | append: site.url | append: '/' %}
+   {% assign href = 'href="' | append: site.url | append: '/' %}
+   <content type="html">{{ post.content | replace: 'src="/', src | replace: 'href="/', href | xml_escape }}</content>
  </entry>
  {% endfor %}
 
