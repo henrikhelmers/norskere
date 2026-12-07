@@ -1,0 +1,30 @@
+name: Check external links
+
+# Runs monthly and on demand. It never blocks a deploy; a failed run only means
+# that a link in a post has moved or disappeared and needs a look.
+on:
+  schedule:
+    - cron: "23 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1.338.0
+        with:
+          bundler-cache: true
+          cache-version: 0
+      - name: Build with Jekyll
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - name: Check external links
+        # 403 and 429 come from sites that block bots or rate-limit, not from broken links
+        run: bundle exec htmlproofer _site --ignore-status-codes "403,429"
