@@ -11,8 +11,11 @@
   --brand: #542cb7;
 }
 
-@font-face { font-family: Fraunces; font-display: swap; src: url(/public/Fraunces--latin_basic.woff2); unicode-range: U+0000-00FF; }
-@font-face { font-family: Fraunces; font-display: swap; src: url(/public/Fraunces--latin_ext.woff2); unicode-range: U+0100-024F; }
+/* Fraunces is only used for the site name, so the font holds just those letters.
+   If the site name changes, rebuild it with fonttools from the full font
+   (public/Fraunces--latin_basic.woff2 in git history, or Fraunces from Google Fonts):
+   pyftsubset Fraunces.woff2 --text="Norskere" --layout-features='*' --flavor=woff2 --output-file=public/Fraunces--norskere.woff2 */
+@font-face { font-family: Fraunces; font-display: swap; src: url(/public/Fraunces--norskere.woff2) format("woff2"); }
 
 *, ::before, ::after {
   box-sizing: border-box;
