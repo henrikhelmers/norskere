@@ -2,11 +2,12 @@
   <div class="container">
     <div class="sidebar-about">
       <img src="/public/logo.png" width="1000" height="1000" alt="">
-      <h1>
-        <a href="/">
-          {{ site.title }}
-        </a>
-      </h1>
+      {% comment %} Only the front page uses the site name as its main heading {% endcomment %}
+      {% if page.url == "/" %}
+        <h1 class="site-title"><a href="/">{{ site.title }}</a></h1>
+      {% else %}
+        <p class="site-title"><a href="/">{{ site.title }}</a></p>
+      {% endif %}
       <p class="lead">{{ site.description }}</p>
     </div>
 

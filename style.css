@@ -108,9 +108,11 @@ img {
 
   img { margin-inline: auto; }
 
-  h1 {
-    margin-top: 0;
+  .site-title {
+    margin-block: 0 .5rem;
     font: 2rem Fraunces, serif;
+    color: var(--heading);
+    text-wrap: balance;
   }
 
   @media (min-width: 48em) {
