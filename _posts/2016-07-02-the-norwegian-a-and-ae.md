@@ -9,7 +9,7 @@ The first letter of the alphabet in most languages which use the Latin alphabet 
 
 In my experience, those whose mother tongue is a Romance or Slavic language struggle with pronouncing the Norwegian _a_{:lang="nb"}.
 
-![Vowels a and ɑ (CC BY-SA 3.0 Ishwar~commonswiki)](/wp-content/Skjermbilde-2016-07-02-kl.-22.10.31-1024x513.png)
+![Vowels a and ɑ (CC BY-SA 3.0 Ishwar~commonswiki)](/wp-content/Skjermbilde-2016-07-02-kl.-22.10.31-1024x513.png){: width="1024" height="513" loading="lazy"}
 
 This X-ray shows the exact position of the tongue when pronouncing the Norwegian /ɑ/, as compared to the Spanish /a/. The back of the tongue is further down when pronouncing the Norwegian /ɑ/ than it is when pronouncing the Spanish /a/.
 

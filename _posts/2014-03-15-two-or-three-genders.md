@@ -7,7 +7,7 @@ tags:
 Singular definite nouns either have the suffix -et (neuter), -en (masculine) or -a (feminine). All of these suffixes are definite articles equivalent to the English «the».
 
 You might have heard or read that feminine nouns can be masculine as well as feminine.
-![Jenta eller jenten](/wp-content/image-1024x350.jpg)
+![Jenta eller jenten](/wp-content/image-1024x350.jpg){: width="1024" height="350" loading="lazy"}
 _-a or -en? Masculine or feminine?_
 
 Norway was under Danish rule for 500 years, during which time Danish was the official written language of Norway. The Danes merged the feminine gender with the masculine gender a long time ago, which did not happen in Norwegian. Other Germanic languages such as Icelandic and German also kept the feminine gender.
