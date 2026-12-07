@@ -1,4 +1,4 @@
 ---
-title: dialects
+title: Dialects
 tag: dialects
 ---

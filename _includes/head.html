@@ -43,11 +43,11 @@
   {% endif %}
 
   <title>
-    {% if page.title == "Home" %}
+    {%- if page.title == "Home" -%}
       {{ site.title }} &middot; {{ site.description }}
-    {% else %}
+    {%- else -%}
       {{ page.title }} &middot; {{ site.title }}
-    {% endif %}
+    {%- endif -%}
   </title>
 
   <link rel="stylesheet" href="/style.css">

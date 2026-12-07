@@ -1,4 +1,4 @@
 ---
-title: pronunciation
+title: Pronunciation
 tag: pronunciation
 ---

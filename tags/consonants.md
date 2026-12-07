@@ -1,4 +1,4 @@
 ---
-title: consonants
+title: Consonants
 tag: consonants
 ---

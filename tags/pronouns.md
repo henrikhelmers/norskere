@@ -1,4 +1,4 @@
 ---
-title: pronouns
+title: Pronouns
 tag: pronouns
 ---

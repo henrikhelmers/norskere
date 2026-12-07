@@ -1,4 +1,4 @@
 ---
-title: nouns
+title: Nouns
 tag: nouns
 ---

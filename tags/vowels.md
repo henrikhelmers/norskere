@@ -1,4 +1,4 @@
 ---
-title: vowels
+title: Vowels
 tag: vowels
 ---
